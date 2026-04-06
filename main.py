@@ -12,7 +12,7 @@ from prediction_page import render_prediction_page
 from methodology_page import render_methodology_page
 
 def main():
-    model, scaler = load_model_and_scaler("random_forest.joblib", "scaler.joblib")
+    model, scaler = load_model_and_scaler("Random_Forest.joblib", "scaler.joblib")
     
     if model and scaler:
         st.sidebar.title("Holy Analytics Loan App")
