@@ -10,7 +10,7 @@ from preprocessing import preprocess_input
 
 def render_prediction_page(model, scaler):
     st.title("Loan Eligibity Predictor")
-    st.write("provide aaplicant details to evaluate loan status.")
+    st.write("Provide applicant details to evaluate loan status.")
     
     with st.container():
         col1, col2 = st.columns(2)
